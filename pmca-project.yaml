@@ -1,0 +1,7 @@
+format: 1
+name: Sony PMCA App Installer
+summary: Windows installer for Sony cameras with PlayMemories Camera Apps support, with a 21-app catalog, offline and online editions, and Chinese/English UI
+category: tool
+cameras: ILCE-6000
+platforms: windows
+author: kkkhs
